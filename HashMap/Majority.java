@@ -47,7 +47,6 @@ class Majority{
             }
         }
         return maxKey;
-
     }
 }
 

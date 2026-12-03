@@ -77,4 +77,5 @@ class ll{
         }
         cur.next=cur.next.next;
     }
+   
 }
